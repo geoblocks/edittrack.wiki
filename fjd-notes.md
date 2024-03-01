@@ -1,0 +1,1 @@
+move pois out of trackdata (make it global)
